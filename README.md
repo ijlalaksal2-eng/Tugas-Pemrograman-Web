@@ -27,6 +27,12 @@ Aplikasi web jurnal harian berbasis PHP, MySQL, Bootstrap 5, dan jQuery AJAX (fi
 3. Buka `http://localhost/phpmyadmin/`, lalu impor file `webdailyjournal.sql` (jika database `webdailyjournal` sudah ada sebelumnya, hapus dulu tabel `article` atau *drop* database lama agar 4 data baru masuk dengan bersih).
 4. Akses web melalui `http://localhost/[nama_folder]/` dan login admin di `http://localhost/[nama_folder]/login.php`.
 
+### Konfigurasi database
+
+Secara default, aplikasi menggunakan database lokal `webdailyjournal` dengan pengguna MySQL `root` tanpa password. Untuk hosting atau konfigurasi lokal lain, salin `config.local.php.example` menjadi `config.local.php`, lalu isi hostname, username, password, dan nama database. File `config.local.php` dikecualikan dari Git agar kredensial tidak ikut dipublikasikan.
+
+Pada InfinityFree, gunakan detail koneksi MySQL yang tercantum di panel hosting; nama database biasanya memiliki prefiks akun.
+
 > **Akun demo lokal:** username `admin`, password `123` (disimpan dengan MD5 pada versi latihan ini — ganti kredensial dan gunakan `password_hash()` sebelum dipublikasikan ke server publik).
 
 ## Catatan
